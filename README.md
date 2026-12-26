@@ -17,11 +17,17 @@ My background is in **software quality, technical product development and AI-ass
 
 **Open to roles in Switzerland and remote teams:** software QA & testing, technical product development and AI automation.
 
-**Start here:** [Try KravTeam demo](https://kravteam-portfolio-demo.impera-agenc-0373.chatgpt.site) · [KravTeam product case study](https://github.com/LeyZee/LeyZee/tree/main/portfolio/kravteam) · [The Cartographer source and technical documentation](https://github.com/LeyZee/the-cartographer) · [Reproducible QA sample](https://github.com/LeyZee/LeyZee/tree/main/portfolio/qa-sample) · [Merged open-source work](#open-source-contributions).
+**Start here:** [Try KravTeam demo](https://kravteam-portfolio-demo.impera-agenc-0373.chatgpt.site) · [Reproducible QA sample](https://github.com/LeyZee/LeyZee/tree/main/portfolio/qa-sample) · [Live websites](#websites-and-digital-experiences) · [Merged open-source work](#open-source-contributions).
 
 ---
 
 ## Selected work
+
+[Product applications](#product-applications) · [Websites and digital experiences](#websites-and-digital-experiences) · [Open-source contributions](#open-source-contributions)
+
+<a id="product-applications"></a>
+
+**Product applications and tools**
 
 ### [KravTeam — product case study](https://github.com/LeyZee/LeyZee/tree/main/portfolio/kravteam)
 
@@ -65,19 +71,59 @@ A visual editor for shaping terrain, placing settlements and checking map constr
 
 **Agency management and AI-assisted conversation workflows**
 
+<a href="https://github.com/LeyZee/impera#les-écrans"><img src="https://raw.githubusercontent.com/LeyZee/impera/main/docs/readme/ecrans/dashboard-jour.webp" width="100%" alt="IMPERA dashboard with example revenue, analytics and operational tasks; fictional data"></a>
+
+<sub>Illustrated with the project's existing demonstration dashboard; all figures and records are fictional.</sub>
+
 A modular application connecting operational workflows with an AI-assisted conversation engine and a supervision dashboard.
 
 - **Technical environment:** TypeScript, React, Fastify and PostgreSQL.
 - **My contribution:** product direction, functional decisions, workflow design and review, with AI-assisted implementation.
 
-[Architecture and documentation](https://github.com/LeyZee/impera#architecture) · [Source code](https://github.com/LeyZee/impera)
+[Architecture and documentation](https://github.com/LeyZee/impera#sous-le-capot) · [Source code](https://github.com/LeyZee/impera)
 
-### Other private product work
+### Clairière — financial reconciliation prototype
 
-- **Business platforms:** customer journeys, booking, payments and administrative tools.
-- **Accounting workflows:** reconciliation and document-processing prototypes.
+**Financial workflows · reproducible imports · traceability**
 
-These repositories remain private. I can discuss the product decisions and relevant workflows without exposing customer data.
+<img src="assets/projects/clairiere-demo.png" width="100%" alt="Clairière fictional demonstration showing sales, fees, a refund, a reconciled bank credit and no duplicate records on re-import">
+
+A prototype that reconciles individual sales, fees, refunds and grouped bank credits. Its versioned example detects missing or contradictory evidence and tests duplicate imports. The screenshot shows the existing fictional demonstration, not actual financial accounts. Private repository; not statutory accounting software.
+
+---
+
+## Websites and digital experiences
+
+### [Messalina Studio](https://messalina.studio/)
+
+**Service business platform · public website · customer and learning journeys**
+
+<a href="https://messalina.studio/"><img src="assets/projects/messalina-studio-public.webp" width="100%" alt="Live Messalina Studio homepage with a warm editorial visual identity and two clear service paths"></a>
+
+Created for a studio offering shibari education and private sessions. The project combines a responsive public website with a private CRM and learning area, including booking, payments, course content, video sessions and replay access.
+
+- **Technical environment:** Next.js, React, TypeScript, Tailwind CSS, PostgreSQL/Drizzle, Stripe and LiveKit.
+- **My contribution:** product and business workflow design, user experience and AI-assisted implementation.
+- **Public evidence:** the live website. The CRM, source code and student records remain private.
+
+<p><a href="https://messalina.studio/"><img src="assets/visit-website.svg" width="180" alt="Visit Messalina Studio"></a></p>
+
+### [The Lady's Realm — Bretonia.dev](https://bretonia.dev/)
+
+**Editorial web design · interactive maps · bilingual community documentation**
+
+<a href="https://bretonia.dev/"><img src="assets/projects/bretonia-public.webp" width="100%" alt="Live Bretonia.dev homepage with parchment-style campaign map, navigation and editorial typography"></a>
+
+The public companion site for an independent Total War: WARHAMMER III fan project. Its visual identity draws on historical maps; it connects regional maps, a lore library, progress updates, modding guides and a structured community feedback journey.
+
+- **My contribution:** visual direction, information architecture, product concept and AI-assisted development.
+- **Public evidence:** an English/French live website and an open project repository. The campaign mod is still in development and is not yet downloadable.
+
+<p><a href="https://bretonia.dev/"><img src="assets/visit-website.svg" width="180" alt="Visit Bretonia.dev"></a></p>
+
+[Open the project repository](https://github.com/LeyZee/the-ladys-realm)
+
+<sub>Website previews captured from the public pages on 27 December 2026 (Paris time). No private customer interfaces are included.</sub>
 
 ---
 

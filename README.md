@@ -49,7 +49,7 @@ A modular application connecting operational workflows with an AI-assisted conve
 
 **Real-world sports club management: membership, planning and invoicing**
 
-<a href="portfolio/kravteam/"><img src="portfolio/kravteam/workflow.svg" width="100%" alt="Illustrative KravTeam member, schedule and invoice workflows with fictional data"></a>
+<a href="portfolio/kravteam/"><img src="portfolio/kravteam/member-grades.png" width="100%" alt="Browser-rendered KravTeam grade-history preview using original components and fictional data"></a>
 
 The original single-club application is used by a Krav Maga club. The case study presents its local-first architecture, product decisions, three real quality improvements and a separate experimental multiclub direction. All visuals use fictional data. The original repository remains private.
 

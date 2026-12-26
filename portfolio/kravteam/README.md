@@ -14,7 +14,11 @@
 
 ## 01 · The operational journey
 
-![Illustrative workflow with fictional members, training sessions and invoices](workflow.svg)
+### Committee dashboard
+
+![Browser-rendered demonstration dashboard with real KravTeam UI components, fictional KPIs and members](dashboard.png)
+
+*Component preview captured in Chromium. Uses the original cards, navigation, charts, belt icons, status chips and martial-arts team emblems; all numbers and identities are synthetic.*
 
 A sports club is not just a member directory. It must coordinate training, attendance, communication, people and finances while serving different audiences.
 
@@ -27,7 +31,17 @@ The original product was built to bring these workflows together:
 
 A member should be able to find the next session or check their account without navigating the committee's administrative tools. Staff should be able to act on exceptions rather than search through several disconnected screens.
 
-The desktop and mobile mockups recreate the product's visual language with invented members, belt grades, attendance and contributions. They are illustrative screens, not production screenshots.
+### A member's training history
+
+![Browser-rendered member grade history using original belt icons, badges and avatar ring](member-grades.png)
+
+Grades and coaching diplomas are deliberately distinct. The committee can review the chronological history; the member can see what they have earned and what comes next.
+
+### The member experience on mobile
+
+<p align="center"><img src="member-mobile.png" width="390" alt="Light-theme preview of the original BeltJourney component, with seven belt grades, coaching diplomas and a fictional member"></p>
+
+*These three browser captures render selected original React components and design-system styles in a local demonstration harness, with fictional data and a neutral demo brand. They are not captures from the connected production application. No database, account, or club member data was used.*
 
 ## 02 · My contribution and product decisions
 
@@ -47,7 +61,7 @@ The product is used by a real club. I don't claim quantified time savings or rev
 
 The system gives the club a distinctive visual identity: graphite and warm white surfaces, a restrained red brand accent, and separate green status cues. The interface has a shared spacing and radius scale, Geist typography, accessible focus treatments and dark/light variants. The same components support the committee's information-rich desktop view and a more focused mobile member experience.
 
-The mockups use the actual design palette and recreate representative flows, while replacing every club logo, member, amount and schedule with invented examples. This shows the design direction without exposing the real club interface or data.
+The previews render the actual BeltIcon, BeltRing, BeltBadge and BeltJourney components, including the original belt drawing geometry, rank colours and distinct diploma treatment. The Card, Sidebar, TopNav, Tabs, Avatar, KPI, Table, status chips and chart components are also reused directly. The display composition uses synthetic fixture data, preserving the typography, 4px spacing scale and light/dark tokens while keeping the actual club identity private.
 
 ---
 
@@ -98,7 +112,9 @@ The repository's December 2026 pull requests document local validation, includin
 
 ## 05 · A multi-club direction
 
-![Illustration of guided onboarding and two distinct in-memory demonstration profiles](multiclub.svg)
+![Browser capture of the independent onboarding prototype at step 2, with fictional club branding](onboarding-prototype.png)
+
+*Actual capture of the separate local prototype at the visual-identity step; not an implemented production multiclub screen.*
 
 The next ambition is to make the product usable by independent clubs without coupling their data or branding. A separate onboarding prototype explores six guided configuration steps: identity, branding, organisation, contributions, team and review, with a live preview, light/dark themes and a first-steps guide.
 
@@ -119,6 +135,6 @@ KravTeam is especially meaningful to me because it has real users. The goal is n
 
 ---
 
-**Confidentiality:** the original application remains private. All screens in this case study are purpose-built illustrations using fictional data, and the diagrams are simplified summaries. No client records, source code, private endpoints, credentials, production assets or private repository links are included. Results are not presented as audited financial reports or security certifications.
+**Confidentiality:** the original application remains private. All screens in this case study are local browser-rendered component or prototype previews using fictional data, and the diagrams are simplified summaries. Public images contain only generic reusable UI elements from the original component library; no actual club logo, client records, source code, private endpoints, credentials or private repository links are included. Results are not presented as audited financial reports or security certifications.
 
 [Back to my GitHub profile](../../README.md)

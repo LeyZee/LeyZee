@@ -11,6 +11,10 @@ A Krav Maga club needs more than a member directory. KravTeam brings training, a
 | **Technical stack** | React · TypeScript · Vite · Dexie · Supabase · PostgreSQL |
 | **Quality tooling** | Vitest · Playwright · TypeScript checks · SQL migration replay |
 
+[**Try the interactive public demo**](https://kravteam-portfolio-demo.impera-agenc-0373.chatgpt.site) · [Reproducible QA sample](../qa-sample/) 
+
+> The standalone, browser-only demo lets visitors explore fictional members, belt grades, attendance and a simulated CHF invoice flow. It is a simplified demonstration, not the production app, and it does not retain data or connect to a real bank.
+
 [Product](#01--the-operational-journey) · [Design](#02--my-contribution-and-product-decisions) · [Architecture](#03--the-technical-architecture) · [Quality](#04--quality-in-practice) · [Multi-club](#05--a-multi-club-direction)
 
 > **About the visuals:** screenshots 01–04 are browser-rendered previews of selected original KravTeam components, assembled in an isolated local fixture. They use fictional data and neutral branding, not the connected production application. Screenshot 07 is a separate, interactive onboarding prototype.

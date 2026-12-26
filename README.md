@@ -1,49 +1,98 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" width="100%" alt="Charles Altman — technical product builder, software QA, web applications and AI automation">
+  <img src="assets/profile-banner.svg" width="100%" alt="Charles Altman — Technical product builder. Software QA, web applications and AI automation.">
 </p>
 
 <p align="center">
-  <a href="https://github.com/LeyZee/the-cartographer"><strong>Featured project</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/TW-Campaign-Map-Modding-Team/CampaignMapToolkit/pull/11"><strong>Open-source contribution</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://fr.linkedin.com/in/charles-altman"><strong>LinkedIn</strong></a>
+  <a href="#selected-work"><img src="assets/view-projects.svg" width="180" alt="View projects"></a>
+  <a href="#open-source-contributions"><img src="assets/open-source.svg" width="180" alt="Open-source contributions"></a>
+  <a href="https://fr.linkedin.com/in/charles-altman"><img src="assets/linkedin.svg" width="180" alt="LinkedIn profile"></a>
 </p>
 
+## Hello, I'm Charles.
+
+I build tools around real problems. I especially enjoy taking a complex workflow and making it intuitive enough for someone else to use, whether that's a business process or a tool for game modding.
+
+My background is in **software quality, technical product development and AI-assisted automation**. After studying software development and working in QA at Solware Auto, I moved into entrepreneurship, building digital products and learning how to turn user feedback into practical improvements.
+
+**Currently exploring:** open-source tooling, reliable agent workflows and the intersection of human-centred design and software engineering.
+
 ---
-
-## About me
-
-I work at the intersection of **software quality, product development and AI automation**. My background combines junior QA experience in enterprise software, entrepreneurship and hands-on product building with AI-assisted development.
-
-- **Solware Auto** · Software acceptance and integration testing, 2021–2023.
-- **BTS SIO, Software Development (SLAM)** · AFIP Lyon, 2023.
-- **Entrepreneurship** · Web applications, CRM products, digital workflows and UX.
 
 ## Selected work
 
-| Project | What it demonstrates |
-| :--- | :--- |
-| **[The Cartographer](https://github.com/LeyZee/the-cartographer)** <br> Open-source 3D campaign map editor for Total War | Interactive web-based editor, JavaScript/WebGL2, Node.js and a documented MCP interface. <br> [Source code](https://github.com/LeyZee/the-cartographer) · [Project website](https://leyzee.github.io/the-cartographer/) |
-| **[IMPERA](https://github.com/LeyZee/impera)** <br> Agency CRM and AI-assisted conversation management | Product direction, workflow design, review and AI-assisted implementation. <br> [Architecture](https://github.com/LeyZee/impera#architecture) |
-| **[CampaignMapToolkit — PR #11](https://github.com/TW-Campaign-Map-Modding-Team/CampaignMapToolkit/pull/11)** <br> Community contribution | File-format bug investigation, regression tests, peer review and an accepted upstream fix. Implemented with AI assistance. <br> [Merged pull request](https://github.com/TW-Campaign-Map-Modding-Team/CampaignMapToolkit/pull/11) |
+### [The Cartographer](https://github.com/LeyZee/the-cartographer)
 
-Other work includes a club management application used by a real sports club, business platforms and accounting workflow prototypes. These repositories are private; demonstrations can be discussed without exposing client data.
+**Open-source 3D campaign map editor for Total War: WARHAMMER III**
 
-## Focus areas
+<a href="https://github.com/LeyZee/the-cartographer"><img src="https://raw.githubusercontent.com/LeyZee/the-cartographer/main/images/window.jpg" width="100%" alt="The Cartographer editor showing a three-dimensional terrain map and editing tools"></a>
 
-| Product & UX | Software quality | Automation & development |
-| :--- | :--- | :--- |
-| Functional specifications | Acceptance and integration testing | AI agents and MCP |
-| User journeys and UI design | Test cases and defect reporting | API integrations and web workflows |
-| Prioritisation and iterative delivery | Regression testing and review | JavaScript / TypeScript ecosystem |
+A visual editor for shaping terrain, placing settlements and checking map constraints. I wanted to make campaign-map creation more accessible and less repetitive.
 
-My approach combines product decisions, AI-assisted implementation, documentation, testing and iterative review. I value working software, clear explanations and feedback from real users.
+- **Technical environment:** JavaScript, WebGL2, Node.js, MCP.
+- **My contribution:** product concept and direction, workflow design, testing and AI-assisted development.
+- **Evidence:** documented MCP interface, a public Windows trial release and automated tests. The full playable-map export pipeline is still in development.
+
+[Explore the project website](https://leyzee.github.io/the-cartographer/) · [Source code](https://github.com/LeyZee/the-cartographer) · [MCP documentation](https://github.com/LeyZee/the-cartographer/blob/main/docs/REFERENCE.md)
+
+### [IMPERA](https://github.com/LeyZee/impera)
+
+**Agency management and AI-assisted conversation workflows**
+
+A modular application connecting operational workflows with an AI-assisted conversation engine and a supervision dashboard.
+
+- **Technical environment:** TypeScript, React, Fastify and PostgreSQL.
+- **My contribution:** product direction, functional decisions, workflow design and review, with AI-assisted implementation.
+
+[Architecture and documentation](https://github.com/LeyZee/impera#architecture) · [Source code](https://github.com/LeyZee/impera)
+
+### Private product work
+
+- **Club management:** a web application used by a Krav Maga club, covering membership, planning and invoicing.
+- **Business platforms:** customer journeys, booking, payments and administrative tools.
+- **Accounting workflows:** reconciliation and document-processing prototypes.
+
+These repositories remain private. I can discuss the product decisions and demonstrate relevant workflows without exposing customer data.
+
+---
+
+## Open-source contributions
+
+I enjoy collaborating on tools that others use, especially investigating defects, reproducing edge cases and making changes easier to review.
+
+**[CampaignMapToolkit · PR #11](https://github.com/TW-Campaign-Map-Modding-Team/CampaignMapToolkit/pull/11)** · Merged September 2026  
+Investigated a file-format parsing defect affecting two campaign maps. The accepted change preserves existing data and adds round-trip regression tests. Two maintainers approved the pull request.
+
+**[Warscape Community Editor · PR #167](https://github.com/MrJox/warscape_community_editor/pull/167)** · Merged December 2026  
+Added support for editing and saving Warhammer III environment and lighting files. The contribution documents compatibility checks, round-trip tests and the limitations of the initial implementation.
+
+Both contributions were developed with AI assistance and reviewed upstream.
+
+---
+
+## Background & focus
+
+**2021–2023 · Solware Auto — Software QA apprenticeship**  
+Functional specifications, acceptance and integration testing, reproduction and reporting of anomalies.
+
+**2023 · BTS SIO (SLAM) — AFIP Lyon**  
+Software development and information systems.
+
+**2022–2026 · Entrepreneurial projects**  
+Web design, web applications, client workflows, product direction and AI-assisted tooling.
+
+### What I care about
+
+- **Product:** clear requirements, useful interfaces and feedback from real users.
+- **Quality:** reproducible bugs, regression testing and transparent limitations.
+- **Technology:** web applications, APIs, model context protocol (MCP) and automation.
+- **Collaboration:** clear documentation, reviewable changes and honest ownership.
+
+I use AI tools as part of my development workflow. I care about being able to explain what a system does, why a decision was made and how the result was checked.
 
 ---
 
 <p align="center">
-  <strong>Open to opportunities</strong><br>
+  <strong>Open to opportunities in Switzerland and remote teams</strong><br>
   Software QA · Technical product · AI automation<br>
-  Switzerland (Geneva / Lausanne) · Remote
+  <a href="https://fr.linkedin.com/in/charles-altman">Connect on LinkedIn</a>
 </p>

@@ -27,7 +27,7 @@ The original product was built to bring these workflows together:
 
 A member should be able to find the next session or check their account without navigating the committee's administrative tools. Staff should be able to act on exceptions rather than search through several disconnected screens.
 
-All illustrations use invented records, dates and amounts. They are not production screenshots.
+The desktop and mobile mockups recreate the product's visual language with invented members, belt grades, attendance and contributions. They are illustrative screens, not production screenshots.
 
 ## 02 · My contribution and product decisions
 
@@ -40,6 +40,14 @@ Three principles shaped this project:
 3. **Design for the club's routine.** Mobile-friendly controls, offline-capable interactions, clear notifications and visible sync states are essential in a training environment.
 
 The product is used by a real club. I don't claim quantified time savings or revenue outcomes without measured evidence.
+
+### A consistent interface for a martial arts club
+
+![KravTeam design system showing actual light and dark palette and example interface controls](design-system.svg)
+
+The system gives the club a distinctive visual identity: graphite and warm white surfaces, a restrained red brand accent, and separate green status cues. The interface has a shared spacing and radius scale, Geist typography, accessible focus treatments and dark/light variants. The same components support the committee's information-rich desktop view and a more focused mobile member experience.
+
+The mockups use the actual design palette and recreate representative flows, while replacing every club logo, member, amount and schedule with invented examples. This shows the design direction without exposing the real club interface or data.
 
 ---
 

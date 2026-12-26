@@ -17,7 +17,7 @@ My background is in **software quality, technical product development and AI-ass
 
 **Open to roles in Switzerland and remote teams:** software QA & testing, technical product development and AI automation.
 
-**Start here:** [KravTeam product case study](https://github.com/LeyZee/LeyZee/tree/main/portfolio/kravteam) · [The Cartographer source and technical documentation](https://github.com/LeyZee/the-cartographer) · [Reproducible QA sample](https://github.com/LeyZee/LeyZee/tree/main/portfolio/qa-sample) · [Merged open-source work](#open-source-contributions).
+**Start here:** [Try KravTeam demo](https://kravteam-portfolio-demo.impera-agenc-0373.chatgpt.site) · [KravTeam product case study](https://github.com/LeyZee/LeyZee/tree/main/portfolio/kravteam) · [The Cartographer source and technical documentation](https://github.com/LeyZee/the-cartographer) · [Reproducible QA sample](https://github.com/LeyZee/LeyZee/tree/main/portfolio/qa-sample) · [Merged open-source work](#open-source-contributions).
 
 ---
 
@@ -35,7 +35,9 @@ The original single-club application is used by a Krav Maga club. The case study
 - **Quality focus:** offline workflows, messaging reliability, responsive interfaces and financial consistency.
 - **Evidence:** original-component previews, documented product decisions and concrete regression fixes. The multi-club architecture is experimental, not a production claim.
 
-[Read the case study](https://github.com/LeyZee/LeyZee/tree/main/portfolio/kravteam)
+<p><a href="https://kravteam-portfolio-demo.impera-agenc-0373.chatgpt.site"><img src="assets/try-kravteam.svg" width="180" alt="Try the interactive KravTeam demo"></a></p>
+
+[Read the case study](https://github.com/LeyZee/LeyZee/tree/main/portfolio/kravteam) · [Open the public demo](https://kravteam-portfolio-demo.impera-agenc-0373.chatgpt.site). No account needed; this standalone interactive demonstration uses entirely fictional data and is not connected to the original club.
 
 ### [Club billing — reproducible QA sample](https://github.com/LeyZee/LeyZee/tree/main/portfolio/qa-sample)
 

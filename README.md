@@ -14,11 +14,27 @@ I build tools around real problems. I especially enjoy taking a complex workflow
 
 My background is in **software quality, technical product development and AI-assisted automation**. After studying software development and working in QA at Solware Auto, I moved into entrepreneurship, building digital products and learning how to turn user feedback into practical improvements.
 
-**Currently exploring:** open-source tooling, reliable agent workflows and the intersection of human-centred design and software engineering.
+**Open to roles in Switzerland and remote teams:** software QA & testing, technical product development and AI automation.
+
+**Start here:** [KravTeam product case study](https://github.com/LeyZee/LeyZee/tree/main/portfolio/kravteam) · [The Cartographer source and technical documentation](https://github.com/LeyZee/the-cartographer) · [Merged open-source work](#open-source-contributions).
 
 ---
 
 ## Selected work
+
+### [KravTeam — product case study](https://github.com/LeyZee/LeyZee/tree/main/portfolio/kravteam)
+
+**Real-world software for a Krav Maga club: membership, grading, planning and Swiss invoicing**
+
+<a href="https://github.com/LeyZee/LeyZee/tree/main/portfolio/kravteam"><img src="portfolio/kravteam/assets/02-member-grade-history.png" width="100%" alt="Browser-rendered KravTeam grade-history preview using original components and fictional data"></a>
+
+The original single-club application is used by a Krav Maga club. The case study presents its local-first architecture, product decisions, three real quality improvements and a separate experimental multiclub direction. All visuals use fictional data. The original repository remains private.
+
+- **Technical environment:** React, TypeScript, Supabase/PostgreSQL, Dexie and Workbox.
+- **Quality focus:** offline workflows, messaging reliability, responsive interfaces and financial consistency.
+- **Evidence:** original-component previews, documented product decisions and concrete regression fixes. The multi-club architecture is experimental, not a production claim.
+
+[Read the case study](https://github.com/LeyZee/LeyZee/tree/main/portfolio/kravteam)
 
 ### [The Cartographer](https://github.com/LeyZee/the-cartographer)
 
@@ -44,16 +60,6 @@ A modular application connecting operational workflows with an AI-assisted conve
 - **My contribution:** product direction, functional decisions, workflow design and review, with AI-assisted implementation.
 
 [Architecture and documentation](https://github.com/LeyZee/impera#architecture) · [Source code](https://github.com/LeyZee/impera)
-
-### [KravTeam — product case study](portfolio/kravteam/)
-
-**Real-world sports club management: membership, planning and invoicing**
-
-<a href="portfolio/kravteam/"><img src="portfolio/kravteam/assets/02-member-grade-history.png" width="100%" alt="Browser-rendered KravTeam grade-history preview using original components and fictional data"></a>
-
-The original single-club application is used by a Krav Maga club. The case study presents its local-first architecture, product decisions, three real quality improvements and a separate experimental multiclub direction. All visuals use fictional data. The original repository remains private.
-
-[Read the case study](portfolio/kravteam/)
 
 ### Other private product work
 

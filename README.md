@@ -5,7 +5,7 @@
 <p align="center">
   <a href="#selected-work"><img src="assets/view-projects.svg" width="180" alt="View projects"></a>
   <a href="#open-source-contributions"><img src="assets/open-source.svg" width="180" alt="Open-source contributions"></a>
-  <a href="https://fr.linkedin.com/in/charles-altman"><img src="assets/linkedin.svg" width="180" alt="LinkedIn profile"></a>
+  <a href="#background-and-focus"><img src="assets/background.svg" width="180" alt="Career background and focus"></a>
 </p>
 
 ## Hello, I'm Charles.
@@ -69,7 +69,7 @@ Both contributions were developed with AI assistance and reviewed upstream.
 
 ---
 
-## Background & focus
+## Background and focus
 
 **2021–2023 · Solware Auto — Software QA apprenticeship**  
 Functional specifications, acceptance and integration testing, reproduction and reporting of anomalies.
@@ -93,6 +93,5 @@ I use AI tools as part of my development workflow. I care about being able to ex
 
 <p align="center">
   <strong>Open to opportunities in Switzerland and remote teams</strong><br>
-  Software QA · Technical product · AI automation<br>
-  <a href="https://fr.linkedin.com/in/charles-altman">Connect on LinkedIn</a>
+  Software QA · Technical product · AI automation
 </p>

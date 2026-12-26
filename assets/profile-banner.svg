@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+<title id="title">Charles Altman — Technical product builder</title>
+<desc id="desc">Software quality, product development and AI automation. Navy and silver design.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1527"/><stop offset="1" stop-color="#1C304A"/></linearGradient>
+  <linearGradient id="silver"><stop stop-color="#EDF2F7"/><stop offset="1" stop-color="#9FB3CA"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#B9CCE2" stroke-opacity=".075"/></pattern>
+</defs>
+<rect width="1200" height="310" rx="20" fill="url(#bg)"/>
+<rect x="1" y="1" width="1198" height="308" rx="19" fill="none" stroke="#7890AB" stroke-opacity=".36"/>
+<path d="M808 0h392v310H620L808 0Z" fill="#223D5B" opacity=".58"/>
+<path d="M808 0h392v310H620L808 0Z" fill="url(#grid)"/>
+<g fill="none" stroke="#9CB3CF" stroke-opacity=".32" stroke-width="1.5"><path d="M895 67l88-48 88 48v96l-88 48-88-48Z"/><path d="M983 19v96l88 48M895 67l88 48-88 48"/><path d="M979 154l74-40 74 40v80l-74 40-74-40Z"/></g>
+<g fill="#B8CCE2"><circle cx="895" cy="67" r="4"/><circle cx="983" cy="115" r="4"/><circle cx="1071" cy="163" r="4"/><circle cx="1053" cy="274" r="4"/></g>
+<rect x="52" y="48" width="54" height="4" rx="2" fill="#B7C9DF"/>
+<text x="52" y="84" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="3" font-weight="bold" fill="#B3C4D9">PRODUCT / QUALITY / AI</text>
+<text x="50" y="158" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="bold" fill="url(#silver)">Charles Altman</text>
+<text x="52" y="204" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#E0E9F3">Technical product builder</text>
+<text x="54" y="248" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#A9BED5">Software QA  ·  Web applications  ·  AI automation</text>
+<path d="M54 270h558" stroke="#8299B6" stroke-opacity=".35"/>
+<text x="1137" y="279" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="1.8" fill="#ACC1D9">@LEYZEE</text>
+</svg>

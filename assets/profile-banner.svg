@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
 <title id="title">Charles Altman — Technical product builder</title>
-<desc id="desc">Software quality, product development and AI automation. Navy and silver design.</desc>
+<desc id="desc">Software quality, product development and AI automation. Navy and silver design with drafting compass and set square.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1527"/><stop offset="1" stop-color="#1C304A"/></linearGradient>
   <linearGradient id="silver"><stop stop-color="#EDF2F7"/><stop offset="1" stop-color="#9FB3CA"/></linearGradient>
@@ -10,8 +10,36 @@
 <rect x="1" y="1" width="1198" height="308" rx="19" fill="none" stroke="#7890AB" stroke-opacity=".36"/>
 <path d="M808 0h392v310H620L808 0Z" fill="#223D5B" opacity=".58"/>
 <path d="M808 0h392v310H620L808 0Z" fill="url(#grid)"/>
-<g fill="none" stroke="#9CB3CF" stroke-opacity=".32" stroke-width="1.5"><path d="M895 67l88-48 88 48v96l-88 48-88-48Z"/><path d="M983 19v96l88 48M895 67l88 48-88 48"/><path d="M979 154l74-40 74 40v80l-74 40-74-40Z"/></g>
-<g fill="#B8CCE2"><circle cx="895" cy="67" r="4"/><circle cx="983" cy="115" r="4"/><circle cx="1071" cy="163" r="4"/><circle cx="1053" cy="274" r="4"/></g>
+<g transform="translate(785 23)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Blueprint construction geometry -->
+  <g stroke="#9FB9D5" stroke-width="1" opacity=".34">
+    <circle cx="149" cy="128" r="91" stroke-dasharray="4 7"/>
+    <path d="M149 19v218M39 128h220M70 49l158 158M70 207L228 49"/>
+    <path d="M69 209a114 114 0 0 1 160 0" stroke-dasharray="3 5"/>
+    <path d="M55 225h188M55 220v10M243 220v10" />
+  </g>
+  <!-- Set square -->
+  <g transform="translate(16 0)" stroke="#9FB3CA" stroke-width="2" opacity=".82">
+    <path d="M210 75L348 213H210Z" fill="#12263D" fill-opacity=".65"/>
+    <path d="M229 121l73 73h-73Z"/>
+    <path d="M210 148h9m-9 13h5m-5 13h9m-9 13h5m-5 13h9M246 213v-7m14 7v-4m14 4v-7m14 7v-4m14 4v-7m14 7v-4"/>
+  </g>
+  <!-- Drafting compass -->
+  <g stroke="url(#silver)" stroke-width="5">
+    <path d="M141 51L92 184l-9 22M157 51l50 133 8 22"/>
+    <path d="M104 145h90" stroke-width="2.5"/>
+    <path d="M149 37V22" stroke-width="6"/>
+    <circle cx="149" cy="45" r="14" fill="#213A57" stroke-width="3"/>
+    <circle cx="149" cy="45" r="4" fill="#D8E4F2" stroke="none"/>
+    <path d="M92 184l-2 11-7 11 4-14Z" fill="#B6C8DC" stroke-width="1.8"/>
+    <path d="M207 184l7 14 1 8-8-12Z" fill="#B6C8DC" stroke-width="1.8"/>
+    <circle cx="149" cy="145" r="6" fill="#223D5B" stroke-width="2"/>
+  </g>
+  <g stroke="#C4D6E9" stroke-width="1.2" opacity=".60">
+    <path d="M145 128h8m-4-4v8"/>
+    <circle cx="83" cy="206" r="3"/><circle cx="215" cy="206" r="3"/>
+  </g>
+</g>
 <rect x="52" y="48" width="54" height="4" rx="2" fill="#B7C9DF"/>
 <text x="52" y="84" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="3" font-weight="bold" fill="#B3C4D9">PRODUCT / QUALITY / AI</text>
 <text x="50" y="158" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="bold" fill="url(#silver)">Charles Altman</text>

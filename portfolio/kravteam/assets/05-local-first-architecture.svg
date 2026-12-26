@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="646" viewBox="0 0 1280 646" role="img" aria-labelledby="title desc">
+<title id="title">KravTeam — Local-first architecture</title><desc id="desc">Two user interfaces share an IndexedDB local data layer with Dexie. Incremental synchronisation communicates with a Supabase Postgres back end with row-level policies and storage. Quality gates cover Typescript, Vitest, Playwright and SQL migration replay.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0E1928"/><stop offset="1" stop-color="#16293C"/></linearGradient><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto-start-reverse"><path d="M1 1L6 4L1 7" fill="none" stroke="#A8B9CC" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="1280" height="646" rx="20" fill="url(#bg)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="32" y="34" width="32" height="4" rx="2" fill="#C7423A"/>
+<text x="32" y="64" fill="#A8B9CC" font-size="15" font-weight="700" letter-spacing="1.6">KRAVTEAM / TECHNICAL ARCHITECTURE</text>
+<rect x="963" y="30" width="285" height="40" rx="20" fill="#21374D" stroke="#456075"/>
+<text x="1105.5" y="55" text-anchor="middle" fill="#DEE8F0" font-size="14" font-weight="700" letter-spacing="1">CURRENT SINGLE-CLUB PRODUCT</text>
+<text x="32" y="112" fill="#F4F7FA" font-size="35" font-weight="700">Local first. Authorisation at the server.</text>
+<text x="32" y="145" fill="#B9C8D8" font-size="20">A responsive interface with explicit synchronisation and access boundaries.</text>
+<!-- equal card dimensions and shared baselines -->
+<g fill="#EEF2F6" stroke="#CAD7E3"><rect x="32" y="183" width="384" height="286" rx="16"/><rect x="448" y="183" width="384" height="286" rx="16"/><rect x="864" y="183" width="384" height="286" rx="16"/></g>
+<g fill="#21374D" font-weight="700" font-size="15" letter-spacing="1.1"><text x="56" y="215">01 / USER INTERFACES</text><text x="472" y="215">02 / LOCAL DATA</text><text x="888" y="215">03 / BACK END</text></g>
+<g fill="#172B3E" font-size="25" font-weight="700"><text x="56" y="250">Two experiences</text><text x="472" y="250">Local-first data</text><text x="888" y="250">Access and persistence</text></g>
+<path d="M56 268H392M472 268H808M888 268H1224" stroke="#CAD7E3"/>
+<g font-size="20" fill="#2B4359">
+<text x="56" y="302">Committee &amp; member views</text><text x="56" y="334">React, TypeScript, PWA</text><text x="56" y="366">Role-aware navigation</text>
+<text x="472" y="302">IndexedDB via Dexie</text><text x="472" y="334">Local reads and pending writes</text><text x="472" y="366">Incremental synchronisation</text>
+<text x="888" y="302">Supabase Auth + Postgres</text><text x="888" y="334">Row-level access policies</text><text x="888" y="366">Storage and synchronisation</text></g>
+<g><rect x="56" y="403" width="336" height="42" rx="8" fill="#DDE6EE"/><rect x="472" y="403" width="336" height="42" rx="8" fill="#DDE6EE"/><rect x="888" y="403" width="336" height="42" rx="8" fill="#DDE6EE"/></g>
+<g font-size="16" font-weight="700" fill="#294761"><text x="72" y="429">One product, two user journeys</text><text x="488" y="429">Responsive, offline-capable UI</text><text x="904" y="429">Server-side permission checks</text></g>
+<g stroke="#A8B9CC" stroke-width="2" fill="none" marker-start="url(#a)" marker-end="url(#a)"><path d="M420 326H444"/><path d="M836 326H860"/></g>
+<rect x="32" y="495" width="1216" height="86" rx="12" fill="#21374D" stroke="#456075"/>
+<text x="56" y="525" fill="#E3EBF2" font-weight="700" font-size="16" letter-spacing=".8">VERIFICATION LAYERS</text>
+<text x="56" y="557" fill="#D4DFE9" font-size="20">TypeScript · Vitest domain tests · Playwright browser journeys · SQL migration replay</text>
+<path d="M32 602H1248" stroke="#456075"/>
+<text x="32" y="627" fill="#A8B9CC" font-size="16">Conceptual diagram. Client-side visibility is not an authorisation boundary.</text>
+</g></svg>

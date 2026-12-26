@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="796" viewBox="0 0 1280 796" role="img" aria-labelledby="title desc">
+<title id="title">KravTeam — Quality in practice</title><desc id="desc">Three merged changes: synchronisation of message previews, dismissing mobile notifications, and separating cash from receivables in annual-close drafts.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0E1928"/><stop offset="1" stop-color="#16293C"/></linearGradient></defs>
+<rect width="1280" height="796" rx="20" fill="url(#bg)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="32" y="34" width="32" height="4" rx="2" fill="#C7423A"/>
+<text x="32" y="64" fill="#A8B9CC" font-size="15" font-weight="700" letter-spacing="1.6">KRAVTEAM / SOFTWARE QUALITY</text>
+<rect x="963" y="30" width="285" height="40" rx="20" fill="#21374D" stroke="#456075"/>
+<text x="1105.5" y="55" text-anchor="middle" fill="#DEE8F0" font-size="14" font-weight="700" letter-spacing="1">MERGED CHANGES / 2026</text>
+<text x="32" y="112" fill="#F4F7FA" font-size="35" font-weight="700">From reported problem to tested improvement.</text>
+<text x="32" y="145" fill="#B9C8D8" font-size="20">Three examples of product decisions and regression-oriented development.</text>
+<!-- shared columns: 56, 464, 872. equal row height 172 -->
+<g fill="#EEF2F6" stroke="#CAD7E3"><rect x="32" y="182" width="1216" height="172" rx="16"/><rect x="32" y="370" width="1216" height="172" rx="16"/><rect x="32" y="558" width="1216" height="172" rx="16"/></g>
+<g fill="#294761"><circle cx="72" cy="215" r="20"/><circle cx="72" cy="403" r="20"/><circle cx="72" cy="591" r="20"/></g>
+<g fill="#FFF" text-anchor="middle" font-size="17" font-weight="700"><text x="72" y="221">01</text><text x="72" y="409">02</text><text x="72" y="597">03</text></g>
+<g fill="#172B3E" font-weight="700" font-size="25"><text x="104" y="223">Reliability · Message synchronisation</text><text x="104" y="411">Mobile UX · Notification panel</text><text x="104" y="599">Business logic · Annual close</text></g>
+<g stroke="#CAD7E3"><path d="M448 244V332M856 244V332M448 432V520M856 432V520M448 620V708M856 620V708"/></g>
+<g fill="#486079" font-size="15" font-weight="700" letter-spacing=".8"><text x="56" y="259">PROBLEM</text><text x="472" y="259">DECISION</text><text x="880" y="259">VERIFICATION</text><text x="56" y="447">PROBLEM</text><text x="472" y="447">DECISION</text><text x="880" y="447">VERIFICATION</text><text x="56" y="635">PROBLEM</text><text x="472" y="635">DECISION</text><text x="880" y="635">VERIFICATION</text></g>
+<g fill="#2B4359" font-size="19">
+<text x="56" y="287">A split Unicode character blocked<tspan x="56" dy="26">a queued conversation update.</tspan></text>
+<text x="472" y="287">Preserve character boundaries;<tspan x="472" dy="26">repair existing queued previews.</tspan></text>
+<text x="880" y="287">Regression tests for deleted<tspan x="880" dy="26">messages and queued retries.</tspan></text>
+<text x="56" y="475">Users needed a clear way to<tspan x="56" dy="26">leave the notification panel.</tspan></text>
+<text x="472" y="475">Add explicit exit, swipe,<tspan x="472" dy="26">outside click and Escape.</tspan></text>
+<text x="880" y="475">Documented checks on small<tspan x="880" dy="26">screens and desktop browsers.</tspan></text>
+<text x="56" y="663">Cash balances and unpaid<tspan x="56" dy="26">amounts tell different stories.</tspan></text>
+<text x="472" y="663">Separate cash and receivables;<tspan x="472" dy="26">preserve reviewable drafts.</tspan></text>
+<text x="880" y="663">Tests for missing values, year<tspan x="880" dy="26">boundaries and audit trail.</tspan></text>
+</g>
+<path d="M32 752H1248" stroke="#456075"/>
+<text x="32" y="778" fill="#A8B9CC" font-size="16">Examples based on private repository history; not a claim of currently green hosted CI.</text>
+</g></svg>

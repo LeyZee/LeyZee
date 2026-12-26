@@ -6,6 +6,7 @@
   <a href="#selected-work"><img src="assets/view-projects.svg" width="180" alt="View projects"></a>
   <a href="#open-source-contributions"><img src="assets/open-source.svg" width="180" alt="Open-source contributions"></a>
   <a href="#background-and-focus"><img src="assets/background.svg" width="180" alt="Career background and focus"></a>
+  <a href="mailto:charles.altm@gmail.com"><img src="assets/contact.svg" width="180" alt="Send Charles an email"></a>
 </p>
 
 ## Hello, I'm Charles.
@@ -108,5 +109,6 @@ I use AI tools as part of my development workflow. I care about being able to ex
 
 <p align="center">
   <strong>Open to opportunities in Switzerland and remote teams</strong><br>
-  Software QA · Technical product · AI automation
+  Software QA · Technical product · AI automation<br>
+  <a href="mailto:charles.altm@gmail.com">charles.altm@gmail.com</a>
 </p>

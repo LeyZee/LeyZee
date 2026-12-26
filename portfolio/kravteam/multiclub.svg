@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="630" viewBox="0 0 1120 630" role="img" aria-labelledby="title desc">
+<title id="title">KravTeam — illustrative multi-club onboarding prototype</title>
+<desc id="desc">Six onboarding stages followed by two fictional club profiles in memory. Club Elan has one simulated member and one step complete; Club Azur has zero. Server isolation remains unverified.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c172a"/><stop offset="1" stop-color="#1b3048"/></linearGradient>
+ <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#c1d0e0" stroke-opacity=".04"/></pattern>
+</defs>
+<rect width="1120" height="630" rx="18" fill="url(#bg)"/><rect width="1120" height="630" rx="18" fill="url(#grid)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+ <path d="M34 37h32" stroke="#b8c8db" stroke-width="4" stroke-linecap="round"/>
+ <text x="35" y="67" font-size="13" letter-spacing="2" font-weight="bold" fill="#a9bfd7">KRAVTEAM / MULTI-CLUB EXPLORATION</text>
+ <text x="34" y="111" font-size="32" font-weight="bold" fill="#f4f7fb">From setup to first steps.</text>
+ <text x="35" y="142" font-size="16" fill="#b8c9dc">A separate, standalone onboarding prototype with no real account or server.</text>
+ <rect x="851" y="29" width="234" height="34" rx="17" fill="#203951" stroke="#8ca4be" stroke-opacity=".6"/>
+ <text x="968" y="51" text-anchor="middle" font-size="11" letter-spacing="1.1" font-weight="bold" fill="#e5edf6">IN-MEMORY DEMO ONLY</text>
+ <rect x="34" y="174" width="1052" height="130" rx="15" fill="#172b43" stroke="#64809d" stroke-opacity=".75"/>
+ <text x="54" y="199" font-size="12" letter-spacing="1.4" font-weight="bold" fill="#b9ccdf">SIX GUIDED CONFIGURATION STEPS</text>
+ <path d="M104 239h910" stroke="#6b829b" stroke-width="2"/>
+ <g fill="#a4bdd6" stroke="#1e3650" stroke-width="2">
+  <circle cx="104" cy="239" r="17"/><circle cx="286" cy="239" r="17"/><circle cx="468" cy="239" r="17"/><circle cx="650" cy="239" r="17"/><circle cx="832" cy="239" r="17"/><circle cx="1014" cy="239" r="17"/>
+ </g>
+ <g font-weight="bold" font-size="13" fill="#14283d" text-anchor="middle">
+  <text x="104" y="244">1</text><text x="286" y="244">2</text><text x="468" y="244">3</text><text x="650" y="244">4</text><text x="832" y="244">5</text><text x="1014" y="244">6</text>
+ </g>
+ <g font-size="14" fill="#edf3fa" text-anchor="middle">
+  <text x="104" y="279">Identity</text><text x="286" y="279">Branding</text><text x="468" y="279">Organisation</text><text x="650" y="279">Contributions</text><text x="832" y="279">Team</text><text x="1014" y="279">Review</text>
+ </g>
+ <g transform="translate(34 326)">
+  <rect width="512" height="198" rx="14" fill="#f3f6f9" stroke="#879fb7"/>
+  <rect x="20" y="19" width="40" height="40" rx="10" fill="#9b3a39"/><text x="40" y="45" text-anchor="middle" font-size="17" font-weight="bold" fill="#fff">É</text>
+  <text x="74" y="36" font-size="19" font-weight="bold" fill="#22374e">Élan Demo</text>
+  <text x="74" y="54" font-size="12" fill="#536d85">ROOM A · FICTIONAL CLUB</text>
+  <rect x="20" y="80" width="216" height="62" rx="9" fill="#e3ebf1"/>
+  <text x="34" y="99" font-size="12" fill="#536d85">Simulated members</text><text x="34" y="127" font-size="25" font-weight="bold" fill="#21374e">1</text>
+  <rect x="248" y="80" width="244" height="62" rx="9" fill="#e3ebf1"/>
+  <text x="262" y="99" font-size="12" fill="#536d85">First steps completed</text><text x="262" y="127" font-size="25" font-weight="bold" fill="#21374e">1 / 4</text>
+  <rect x="20" y="161" width="472" height="10" rx="5" fill="#c4d2df"/><rect x="20" y="161" width="118" height="10" rx="5" fill="#9b3a39"/>
+  <text x="20" y="189" font-size="11" fill="#52697e">Return to this profile: its in-memory progress is preserved.</text>
+ </g>
+ <path d="M552 423h16m-5-5 5 5-5 5" fill="none" stroke="#d4e1ef" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+ <g transform="translate(574 326)">
+  <rect width="512" height="198" rx="14" fill="#f3f6f9" stroke="#879fb7"/>
+  <rect x="20" y="19" width="40" height="40" rx="10" fill="#36659a"/><text x="40" y="45" text-anchor="middle" font-size="17" font-weight="bold" fill="#fff">A</text>
+  <text x="74" y="36" font-size="19" font-weight="bold" fill="#22374e">Azur Demo</text>
+  <text x="74" y="54" font-size="12" fill="#536d85">ROOM B · FICTIONAL CLUB</text>
+  <rect x="20" y="80" width="216" height="62" rx="9" fill="#e3ebf1"/>
+  <text x="34" y="99" font-size="12" fill="#536d85">Simulated members</text><text x="34" y="127" font-size="25" font-weight="bold" fill="#21374e">0</text>
+  <rect x="248" y="80" width="244" height="62" rx="9" fill="#e3ebf1"/>
+  <text x="262" y="99" font-size="12" fill="#536d85">First steps completed</text><text x="262" y="127" font-size="25" font-weight="bold" fill="#21374e">0 / 4</text>
+  <rect x="20" y="161" width="472" height="10" rx="5" fill="#c4d2df"/>
+  <text x="20" y="189" font-size="11" fill="#52697e">A second fictional profile starts with no simulated members.</text>
+ </g>
+ <rect x="34" y="545" width="1052" height="51" rx="10" fill="#203951" stroke="#8ca4be" stroke-opacity=".5"/>
+ <circle cx="55" cy="570" r="5" fill="#a8cbb9"/>
+ <text x="70" y="566" font-size="13" font-weight="bold" fill="#edf4fa">Prototype: 12 Node tests and a desktop-browser walkthrough.</text>
+ <text x="70" y="582" font-size="12" fill="#bccde0">Server-side multi-tenancy and cross-club access controls have not been validated.</text>
+ <text x="1065" y="575" font-size="13" font-weight="bold" fill="#edf4fa" text-anchor="end">02 / EXPERIMENT</text>
+</g>
+</svg>

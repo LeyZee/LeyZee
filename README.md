@@ -45,13 +45,22 @@ A modular application connecting operational workflows with an AI-assisted conve
 
 [Architecture and documentation](https://github.com/LeyZee/impera#architecture) · [Source code](https://github.com/LeyZee/impera)
 
-### Private product work
+### [KravTeam — product case study](portfolio/kravteam/)
 
-- **Club management:** a web application used by a Krav Maga club, covering membership, planning and invoicing.
+**Real-world sports club management: membership, planning and invoicing**
+
+<a href="portfolio/kravteam/"><img src="portfolio/kravteam/workflow.svg" width="100%" alt="Illustrative KravTeam member, schedule and invoice workflows with fictional data"></a>
+
+The original single-club application is used by a Krav Maga club. The case study presents its product decisions and a separate, experimental multiclub onboarding direction. All visuals use fictional data. The original repository remains private.
+
+[Read the case study](portfolio/kravteam/)
+
+### Other private product work
+
 - **Business platforms:** customer journeys, booking, payments and administrative tools.
 - **Accounting workflows:** reconciliation and document-processing prototypes.
 
-These repositories remain private. I can discuss the product decisions and demonstrate relevant workflows without exposing customer data.
+These repositories remain private. I can discuss the product decisions and relevant workflows without exposing customer data.
 
 ---
 

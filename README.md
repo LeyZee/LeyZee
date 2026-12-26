@@ -17,7 +17,7 @@ My background is in **software quality, technical product development and AI-ass
 
 **Open to roles in Switzerland and remote teams:** software QA & testing, technical product development and AI automation.
 
-**Start here:** [KravTeam product case study](https://github.com/LeyZee/LeyZee/tree/main/portfolio/kravteam) · [The Cartographer source and technical documentation](https://github.com/LeyZee/the-cartographer) · [Merged open-source work](#open-source-contributions).
+**Start here:** [KravTeam product case study](https://github.com/LeyZee/LeyZee/tree/main/portfolio/kravteam) · [The Cartographer source and technical documentation](https://github.com/LeyZee/the-cartographer) · [Reproducible QA sample](https://github.com/LeyZee/LeyZee/tree/main/portfolio/qa-sample) · [Merged open-source work](#open-source-contributions).
 
 ---
 
@@ -37,6 +37,14 @@ The original single-club application is used by a Krav Maga club. The case study
 
 [Read the case study](https://github.com/LeyZee/LeyZee/tree/main/portfolio/kravteam)
 
+### [Club billing — reproducible QA sample](https://github.com/LeyZee/LeyZee/tree/main/portfolio/qa-sample)
+
+**Independent synthetic exercise · 22 passing local tests · JavaScript / Node.js**
+
+A compact, AI-assisted reference model for bank reconciliation: exact reference and amount matching, duplicate imports, ambiguous matches requiring review, refunds, cancellation, and club-scoped identifiers. The test matrix connects business rules to positive and negative assertions. No production data or bank connection.
+
+[Read the sample and run its tests](https://github.com/LeyZee/LeyZee/tree/main/portfolio/qa-sample) · [View acceptance tests](https://github.com/LeyZee/LeyZee/blob/main/portfolio/qa-sample/tests/billing.test.mjs)
+
 ### [The Cartographer](https://github.com/LeyZee/the-cartographer)
 
 **Open-source 3D campaign map editor for Total War: WARHAMMER III**
@@ -47,9 +55,9 @@ A visual editor for shaping terrain, placing settlements and checking map constr
 
 - **Technical environment:** JavaScript, WebGL2, Node.js, MCP.
 - **My contribution:** product concept and direction, workflow design, testing and AI-assisted development.
-- **Evidence:** documented MCP interface, a public Windows trial release and automated tests. The full playable-map export pipeline is still in development.
+- **Evidence:** documented MCP interface, a public Windows trial release and automated tests. The full playable-map export pipeline is still in development. A successful public Windows installer workflow also exercised installation, updates, failure/removal and GUI smoke checks.
 
-[Explore the project website](https://leyzee.github.io/the-cartographer/) · [Source code](https://github.com/LeyZee/the-cartographer) · [MCP documentation](https://github.com/LeyZee/the-cartographer/blob/main/docs/REFERENCE.md)
+[Explore the project website](https://leyzee.github.io/the-cartographer/) · [Source code](https://github.com/LeyZee/the-cartographer) · [MCP documentation](https://github.com/LeyZee/the-cartographer/blob/main/docs/REFERENCE.md) · [Successful Windows QA workflow](https://github.com/LeyZee/the-cartographer/actions/runs/51940007232)
 
 ### [IMPERA](https://github.com/LeyZee/impera)
 
